@@ -13,17 +13,17 @@
 <body>
 <main><article class="card"><div class="inner">
   <h1>eco-aerospace-workload-scheduler</h1>
-  <div class="architecture">JavaScript workflow records, explicit validation, persistence, and browser execution</div>
-  <div class="tag">JavaScript architecture</div>
+  <div class="architecture">typed Rust selection logic, strict invariants, duplicate detection, and bounded scheduling</div>
+  <div class="tag">Rust architecture</div>
   <div class="messages" id="messages"><div class="message assistant">Ask for an execution summary, project status, or next recommended action.</div></div>
   <div class="row"><input id="prompt" placeholder="Ask about this repository"><button id="send">Send</button></div>
 </div></article></main>
 <script>
 const escapeHtml=value=>String(value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[char]);
 function send(){const input=document.querySelector("#prompt"),text=input.value.trim();if(!text)return;const messages=document.querySelector("#messages");messages.insertAdjacentHTML("beforeend",'<div class="message user">'+escapeHtml(text)+"</div>");
-let response="This repository uses JavaScript-specific domain validation and deterministic core behavior.";
-if(/status|health|summary/i.test(text))response="Status: ready. Architecture: JavaScript workflow records, explicit validation, persistence, and browser execution.";
-if(/test|run|build/i.test(text))response="Use this repository's README and CI workflow for the native JavaScript build and test commands.";
+let response="This repository uses Rust-specific domain validation and deterministic core behavior.";
+if(/status|health|summary/i.test(text))response="Status: ready. Architecture: typed Rust selection logic, strict invariants, duplicate detection, and bounded scheduling.";
+if(/test|run|build/i.test(text))response="Use this repository's README and CI workflow for the native Rust build and test commands.";
 messages.insertAdjacentHTML("beforeend",'<div class="message assistant">'+escapeHtml(response)+"</div>");input.value="";messages.scrollTop=messages.scrollHeight}
 document.querySelector("#send").onclick=send;document.querySelector("#prompt").addEventListener("keydown",event=>{if(event.key==="Enter")send()});
 </script>
