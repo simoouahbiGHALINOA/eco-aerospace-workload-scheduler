@@ -1,0 +1,1 @@
+- Browser chat interface: docs/chat.html
