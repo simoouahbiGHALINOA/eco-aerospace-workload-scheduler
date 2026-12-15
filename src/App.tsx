@@ -202,7 +202,7 @@ function AboutPage() {
         <h1>Building <span className="gradient-text">ECO</span>, one idea at a time.</h1>
         <p>eco-aerospace-workload-scheduler is an independently completed ECO-SYS project, connected to the ecosystem with licensed and encrypted configuration.</p>
         <div className="hero-actions">
-          <a className="secondary-button" href={PROFILE_URL} target="_blank" rel="noreferrer"><Github size={16} /> GitHub profile <ArrowUpRight size={15} /></a>
+          <a className="secondary-button" href={PROFILE_URL} target="_blank" rel="noreferrer">GitHub profile</a>
           <a className="secondary-button" href={SOURCE_URL} target="_blank" rel="noreferrer">Explore ECOS-SYS <ArrowUpRight size={15} /></a>
         </div>
       </section>
