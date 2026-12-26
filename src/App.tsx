@@ -5,6 +5,7 @@ import {
   ChevronRight,
   CircleHelp,
   Clock3,
+  Code2,
   House,
   Info,
   Moon,
@@ -16,6 +17,7 @@ import {
   Sun,
   UserPlus,
   X,
+  Github,
 } from 'lucide-react';
 import { EcoPreferencesPanel } from '@eco/browser-preferences/react';
 import PwaInstallButton from './components/PwaInstallButton';
